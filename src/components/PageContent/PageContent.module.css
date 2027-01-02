@@ -1,0 +1,6 @@
+.content {
+    box-sizing: border-box;
+    max-inline-size: var(--content-max-width);
+    margin-inline: auto;
+    padding: 2rem var(--content-inline-padding);
+}

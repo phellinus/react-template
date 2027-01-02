@@ -1,0 +1,7 @@
+.panel {
+    max-inline-size: 28rem;
+    margin-inline: auto;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+}

@@ -1,0 +1,25 @@
+.header {
+    border-block-end: 1px solid var(--color-border);
+}
+
+.headerInner,
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.25rem;
+}
+
+.headerInner {
+    box-sizing: border-box;
+    justify-content: space-between;
+    max-inline-size: var(--content-max-width);
+    margin-inline: auto;
+    padding: 0.75rem var(--content-inline-padding);
+}
+
+.brand,
+.nav [aria-current='page'] {
+    color: inherit;
+    font-weight: 700;
+}

@@ -1,0 +1,14 @@
+.guide {
+    max-inline-size: 40rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+}
+
+.guide h2 {
+    margin-block: 0 0.5rem;
+}
+
+.guide p {
+    margin-block: 0;
+}

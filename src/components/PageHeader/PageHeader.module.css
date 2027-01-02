@@ -1,0 +1,12 @@
+.header {
+    margin-block-end: 1.25rem;
+}
+
+.title {
+    margin-block: 0;
+    line-height: 1.2;
+}
+
+.description {
+    margin-block: 0.5rem 0;
+}
