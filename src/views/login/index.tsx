@@ -3,6 +3,6 @@ const LoginPage = () => {
         <>
             <h1>登录Nova Panel</h1>
         </>
-    );
-};
-export default LoginPage;
+    )
+}
+export default LoginPage

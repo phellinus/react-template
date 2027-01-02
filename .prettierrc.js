@@ -8,11 +8,11 @@ export default {
     printWidth: 120,
     tabWidth: 4,
     useTabs: false,
-    semi: true,
+    semi: false,
     vueIndentScriptAndStyle: true,
     quoteProps: 'as-needed',
     jsxSingleQuote: true,
     proseWrap: 'preserve',
     htmlWhitespaceSensitivity: 'ignore',
     endOfLine: 'auto',
-};
+}

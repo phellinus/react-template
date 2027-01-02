@@ -3,7 +3,7 @@ const Welcome = () => {
         <>
             <h1>欢迎来到Nova Panel</h1>
         </>
-    );
-};
+    )
+}
 
-export default Welcome;
+export default Welcome

@@ -1,7 +1,7 @@
-import { createBrowserRouter } from 'react-router-dom';
-import LoginPage from '../views/login';
-import HomePage from '../views/home';
-import Welcome from '../views/welcome';
+import { createBrowserRouter } from 'react-router-dom'
+import LoginPage from '../views/login'
+import HomePage from '../views/home'
+import Welcome from '../views/welcome'
 
 const router = createBrowserRouter([
     {
@@ -16,6 +16,6 @@ const router = createBrowserRouter([
         path: '/welcome',
         element: <Welcome />,
     },
-]);
+])
 
-export default router;
+export default router
